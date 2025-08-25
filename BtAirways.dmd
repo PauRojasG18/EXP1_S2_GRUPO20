@@ -1,0 +1,8 @@
+<?xml version = '1.0' encoding = 'UTF-8'?>
+<OSDM_Design class="oracle.dbtools.crest.model.design.Design" name="BtAirways" id="02C717FA-6CFB-14BB-D703-6B1D96927E3F" version="3.5">
+<createdBy>paurojas</createdBy>
+<createdTime>2025-08-25 02:53:41 UTC</createdTime>
+<ownerDesignName>BtAirways</ownerDesignName>
+<capitalNames>false</capitalNames>
+<designId>02C717FA-6CFB-14BB-D703-6B1D96927E3F</designId>
+</OSDM_Design>
